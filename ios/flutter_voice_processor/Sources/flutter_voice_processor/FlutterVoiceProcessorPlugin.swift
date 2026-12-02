@@ -1,5 +1,5 @@
 //
-// Copyright 2020-2024 Picovoice Inc.
+// Copyright 2020-2026 Picovoice Inc.
 //
 // You may not use this file except in compliance with the license. A copy of the license is located in the "LICENSE"
 // file accompanying this source.
@@ -15,7 +15,7 @@ import AVFoundation
 
 import ios_voice_processor
 
-public class SwiftFlutterVoiceProcessorPlugin: NSObject, FlutterPlugin, FlutterStreamHandler {
+public class FlutterVoiceProcessorPlugin: NSObject, FlutterPlugin, FlutterStreamHandler {
 
     private let voiceProcessor = VoiceProcessor.instance
 
@@ -26,7 +26,7 @@ public class SwiftFlutterVoiceProcessorPlugin: NSObject, FlutterPlugin, FlutterS
     private var isSettingsErrorReported = false
 
     public static func register(with registrar: FlutterPluginRegistrar) {
-        let instance = SwiftFlutterVoiceProcessorPlugin()
+        let instance = FlutterVoiceProcessorPlugin()
 
         let methodChannel = FlutterMethodChannel(
             name: "flutter_voice_processor_methods",

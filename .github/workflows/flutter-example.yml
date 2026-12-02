@@ -25,15 +25,11 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        flutter-version: ['3.3.0', '3.22.2']
+        flutter-version: ['3.50.0']
         include:
-        - flutter-version: 3.3.0
-          gradle-version: 6.5
-          agp-version: 4.1.3
-          java-version: 11
-        - flutter-version: 3.22.2
-          gradle-version: 8.2
-          agp-version: 8.2.2
+        - flutter-version: 3.50.0
+          gradle-version: 9.4.1
+          agp-version: 9.2.0
           java-version: 17
 
     steps:
@@ -73,7 +69,7 @@ jobs:
     runs-on: macos-latest
     strategy:
       matrix:
-        flutter-version: ['3.3.0', '3.22.2']
+        flutter-version: ['3.50.0']
 
     steps:
     - uses: actions/checkout@v3
