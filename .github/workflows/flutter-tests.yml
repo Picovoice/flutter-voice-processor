@@ -35,6 +35,7 @@ jobs:
       uses: subosito/flutter-action@v2
       with:
         flutter-version: 3.50.0
+        channel: stable
 
     - name: Install dependencies
       run: flutter pub get
@@ -53,6 +54,7 @@ jobs:
       uses: subosito/flutter-action@v2
       with:
         flutter-version: 3.50.0
+        channel: stable
 
     - name: Update Cocoapods repo
       run: pod repo update

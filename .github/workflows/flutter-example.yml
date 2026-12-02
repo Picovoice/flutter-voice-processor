@@ -28,7 +28,7 @@ jobs:
         flutter-version: ['3.50.0']
         include:
         - flutter-version: 3.50.0
-          gradle-version: 8.2
+          gradle-version: 9.4.1
           agp-version: 8.2.2
           java-version: 17
 
