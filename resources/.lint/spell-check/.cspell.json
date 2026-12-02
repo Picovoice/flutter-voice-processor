@@ -38,7 +38,7 @@
     "**/*.pbxproj",
     "**/*.xcscheme",
     "**/*.m",
-    "**/ephemeral"
+    "**/ephemeral",
 
     // java
     "**/build.gradle",

@@ -1,40 +1,36 @@
-apply plugin: 'com.android.application'
-apply from: "$defaultFlutterRoot/packages/flutter_tools/gradle/flutter.gradle"
+plugins {
+    id "com.android.application"
+    id "dev.flutter.flutter-gradle-plugin"
+}
 
 android {
-    def agpVersion = com.android.Version.ANDROID_GRADLE_PLUGIN_VERSION
-    if (agpVersion.tokenize('.')[0].toInteger() >= 7) {
-        namespace "ai.picovoice.flutter.voiceprocessorexample"
+    namespace = "ai.picovoice.flutter.voiceprocessorexample"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
+
+    buildFeatures {
+        buildConfig = true
     }
 
-    if (agpVersion.tokenize('.')[0].toInteger() >= 8) {
-        buildFeatures {
-            buildConfig = true
-        }
-    }
-    compileSdk 33
-
-    lintOptions {
-        disable 'InvalidPackage'
+    lint {
+        disable "InvalidPackage"
     }
 
     defaultConfig {
-        applicationId "ai.picovoice.flutter.voiceprocessorexample"
-        minSdkVersion 21
-        targetSdkVersion 33
-        versionCode defaultFlutterVersionCode.toInteger()
-        versionName defaultFlutterVersionName
+        applicationId = "ai.picovoice.flutter.voiceprocessorexample"
+        minSdk = flutter.minSdkVersion
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
     }
 
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig signingConfigs.debug
+            signingConfig = signingConfigs.debug
         }
     }
 }
 
 flutter {
-    source '../..'
+    source "../.."
 }
