@@ -31,6 +31,11 @@ jobs:
     steps:
     - uses: actions/checkout@v3
 
+    - name: Install Flutter 3.50.0
+      uses: subosito/flutter-action@v2
+      with:
+        flutter-version: 3.50.0
+
     - name: Install dependencies
       run: flutter pub get
 
@@ -43,6 +48,11 @@ jobs:
 
     steps:
     - uses: actions/checkout@v3
+
+    - name: Install Flutter 3.50.0
+      uses: subosito/flutter-action@v2
+      with:
+        flutter-version: 3.50.0
 
     - name: Update Cocoapods repo
       run: pod repo update
