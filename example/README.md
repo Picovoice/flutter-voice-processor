@@ -13,9 +13,9 @@ the `VoiceProcessor`.
 
 ## Compatibility
 
-- Flutter 1.20.0+
-- Android 5.0+ (API 21+)
-- iOS 11.0+
+- Flutter 3.50.0+
+- Android 7.0+ (API 24+)
+- iOS 15.0+
 
 ## Building
 

@@ -38,9 +38,9 @@ data (16-bit, mono PCM) to the user via listeners.
 
 ## Compatibility
 
-- Flutter 1.20.0+
-- Android 5.0+ (API 21+)
-- iOS 13.0+
+- Flutter 3.50.0+
+- Android 7.0+ (API 24+)
+- iOS 15.0+
 
 ## Installation
 
