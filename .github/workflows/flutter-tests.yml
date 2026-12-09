@@ -31,6 +31,9 @@ jobs:
     steps:
     - uses: actions/checkout@v3
 
+    - name: Install jq
+      run: sudo apt-get install -y jq
+
     - name: Install Flutter 3.50.0
       uses: subosito/flutter-action@v2
       with:
@@ -48,6 +51,9 @@ jobs:
 
     steps:
     - uses: actions/checkout@v3
+
+    - name: Install jq
+      run: brew install jq
 
     - name: Install Flutter 3.50.0
       uses: subosito/flutter-action@v2
